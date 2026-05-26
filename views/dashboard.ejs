@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background:#0f1117; font-family:'Segoe UI',system-ui,sans-serif; color:#e2e8f0; }
+    .content { max-width: 800px; margin: 3rem auto; padding: 0 1.5rem; }
+    h1 { font-size:1.8rem; margin-bottom:0.5rem; color:#f1f5f9; }
+    p  { color:#64748b; }
+  </style>
+</head>
+<body>
+
+  <%- include('partials/navbar') %>
+
+  <div class="content">
+    <h1>📊 Dashboard</h1>
+    <p>Bem-vindo, <strong style="color:#6366f1;"><%= user.name %></strong>! Você está autenticado.</p>
+  </div>
+
+</body>
+</html>
