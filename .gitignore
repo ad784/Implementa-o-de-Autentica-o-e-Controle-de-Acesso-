@@ -1,0 +1,7 @@
+node_modules/
+database.sqlite
+.env
+/.vscode/
+npm-debug.log
+package-lock.json
+.DS_Store
